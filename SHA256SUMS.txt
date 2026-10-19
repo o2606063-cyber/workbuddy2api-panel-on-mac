@@ -1,0 +1,3 @@
+2e8fd048429455c98e3ce387157b79864b71a9cef0e9f10ba9cb9f96548bf899  wb2api-panel-v1.13.0-macos-universal.tar.gz
+91d39b854db9ccebf1803e3f49fb1b286f27673eab9654dcfeffc99787e41296  wb2api-panel-v1.13.0-macos-amd64.tar.gz
+f2fbd392d7e1415146c381b9b6a1795acdcd7589d30e0a5c3787488e570fbd6c  wb2api-panel-v1.13.0-macos-arm64.tar.gz
