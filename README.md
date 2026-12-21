@@ -68,4 +68,4 @@ Mac 可执行文件使用本地临时签名，没有使用 Apple Developer ID �
 
 ## License
 
-本编译包按照上游项目的 [MIT License](LICENSE) 再分发，并完整保留原始版权声明。
+本编译包按照上游项目的 [MIT License](LICENSE) 再分发，并完整保留原始版权声明。本仓库作者独立编写、且有权单独授权的文档文字（`README.md`、`SOURCE.md` 和 `RELEASE_NOTES.md`）采用 [MITNC-1.0](LICENSE-MITNC)；其中第三方内容、上游软件及其编译包仍遵循各自原许可证。此前已授予的许可权利不受影响。
